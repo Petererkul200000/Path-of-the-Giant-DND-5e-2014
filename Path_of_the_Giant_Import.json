@@ -6,7 +6,7 @@
   "archetypes": [
     {
       "name": "Path of the Giant",
-      "displayname": "Path of the Giant",
+      "displayname": "Giant",
       "class": "Barbarian",
       "previewtext": "Barbarians who draw on giant magic to grow in stature, empower weapons with elemental energy, and hurl foes across the battlefield.",
       "level": {
