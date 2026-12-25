@@ -1,0 +1,43 @@
+{
+  "backgrounds": [],
+  "races": [],
+  "subraces": [],
+  "classes": [],
+  "archetypes": [
+    {
+      "name": "Path of the Giant",
+      "displayname": "Path of the Giant",
+      "class": "Barbarian",
+      "previewtext": "Barbarians who draw on giant magic to grow in stature, empower weapons with elemental energy, and hurl foes across the battlefield.",
+      "level": {
+        "3": [
+          {
+            "featuretextwithbullet": "Giant's Power: You learn to speak, read, and write Giant. If you already know it, learn another language. You also learn either the druidcraft or thaumaturgy cantrip; Wisdom is your spellcasting ability for it."
+          },
+          {
+            "featuretextwithbullet": "Giant's Havoc: While raging, your reach increases by 5 feet. If you are smaller than Large and have room, you become Large along with your equipment. When you hit with a ranged attack using a weapon thrown with Strength, add your Rage Damage bonus to the damage."
+          }
+        ],
+        "6": [
+          {
+            "featuretextwithbullet": "Elemental Cleaver: When you enter your rage, you can imbue one weapon you are holding with acid, cold, fire, thunder, or lightning energy. While you wield it during that rage, it deals an extra 1d6 damage of the chosen type and its damage type changes to that type. It gains the thrown property (range 20/60) and returns to your hand immediately after a hit or miss. While raging, you can use a bonus action to change its damage type to another listed type."
+          }
+        ],
+        "10": [
+          {
+            "featuretextwithbullet": "Mighty Impel: While raging, you can use a bonus action to choose a Large or smaller creature you can see within 30 feet. It must succeed on a Strength saving throw (DC 8 + your proficiency bonus + your Strength modifier) or be moved up to 30 feet to an unoccupied space you can see. An unwilling creature also takes 3d6 bludgeoning damage and falls prone. A willing creature can choose to fail."
+          }
+        ],
+        "14": [
+          {
+            "featuretextwithbullet": "Demiurgic Colossus: While raging, you can become Huge if there is room, your reach increases by 10 feet, and Elemental Cleaver's extra damage increases to 2d6. Mighty Impel can now affect creatures up to Huge."
+          }
+        ]
+      }
+    }
+  ],
+  "sharedclassfeatures": [],
+  "sharedclassfeaturemenus": [],
+  "feats": [],
+  "weapons": []
+}
